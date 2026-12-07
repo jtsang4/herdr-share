@@ -12,6 +12,6 @@
 	},
 	"packageManager": "pnpm@12.21.0",
 	"devDependencies": {
-		"playwright": "^1.65.1"
+		"playwright": "^1.65.2"
 	}
 }
